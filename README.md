@@ -36,7 +36,7 @@ How to Run Locally
    pip install -r requirements.txt
    
 4. Run the app:
-   ``bash
+   ```bash
    flask run
 
 5. Open your browser and go to: http://127.0.0.1:5000
